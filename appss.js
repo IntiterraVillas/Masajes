@@ -789,13 +789,8 @@ const enhancedStyles = `
     }
 
     /* Header Auto-Hide */
-    .header.hidden {
-      transform: translateY(-100%);
-      transition: transform 0.3s ease-in-out;
-    }
-
     .header.scrolled {
-      background: rgba(10, 10, 10, 0.95);
+      background: rgba(255, 255, 255, 0.95); /* Fondo claro con transparencia */
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-color);
     }
